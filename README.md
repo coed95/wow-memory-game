@@ -27,6 +27,8 @@ After winning or losing, you can start a new game by clicking **Play Again**.
 - Vite
 - HTML5
 - CSS3
+- Vitest
+- React Testing Library
 
 ## Installation
 
@@ -62,6 +64,35 @@ To preview the production build locally:
 ```bash
 npm run preview
 ```
+
+## Testing
+
+The project uses Vitest and React Testing Library for unit and integration testing.
+
+The test suite covers:
+
+- Card selection and uniqueness
+- Guaranteed availability of unselected cards
+- Initial rendering
+- Score progression
+- Defeat and victory conditions
+- Game restart and best score retention
+
+Run all tests:
+
+```bash
+npm test
+```
+
+Run tests in watch mode:
+
+```bash
+npm run test:watch
+```
+
+## Continuous Integration
+
+GitHub Actions automatically runs ESLint and the test suite before building and deploying the application to GitHub Pages.
 
 ## Future Improvements
 
